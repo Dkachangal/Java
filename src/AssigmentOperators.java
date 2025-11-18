@@ -4,5 +4,7 @@ public class AssigmentOperators {
         int b = 200;
         System.out.println(a++);
         System.out.println(--b);
+        int z = 1;
+        System.out.println(z++ + z);
     }
 }
