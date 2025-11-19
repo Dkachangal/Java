@@ -1,4 +1,6 @@
 public class Car {
+    // Both Fields and Methods Encapsulated in a class
+
     // Fields of Car
     int speed;
     private String color = "Red";
@@ -8,8 +10,14 @@ public class Car {
         if (speed >= 100) {
             System.out.println("Driving the car at " + speed);
         }
-
-        // Both Fields and Methods Encapsulated in a class
-
     }
+
+    //constructor
+    public Car (String color) {
+        this.color = color;
+    }
+    void setSpeed(int speed) {
+        this.speed = speed;
+    }
+
 }
