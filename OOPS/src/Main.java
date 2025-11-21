@@ -10,9 +10,28 @@ class Main {
 
 
         System.out.println("My Car. speed = " + String.valueOf(myCar.speed));
-        System.out.println("My Car. speed = " +myCar.color("Hello") );
+        //System.out.println("My Car. speed = " +myCar.color("Hello") );
 
-        myCar.driving_mes(myCar.speed);
+        dog myDog = new dog();
+        myDog.sound();
+
+        cat myCat = new cat();
+        myCat.sound();
 
     }
+}
+
+class dog  extends animals{
+    @Override
+    void sound() {
+        System.out.println("BARK BARK BARK!!!");
+    }
+}
+
+class cat extends animals {
+    @Override
+    void sound() {
+        System.out.println("Meow Meow Meow !!!");
+    }
+
 }
