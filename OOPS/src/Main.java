@@ -18,6 +18,21 @@ class Main {
         cat myCat = new cat();
         myCat.sound();
 
+        Mobile newPhone = new  Mobile();
+        newPhone.callNumber();
+
+
+    }
+}
+
+interface  MobileInterface {
+    void callNumber();
+}
+
+class Mobile implements MobileInterface {
+    @Override
+    public void callNumber() {
+        System.out.println("Calling ...");
     }
 }
 
@@ -35,3 +50,4 @@ class cat extends animals {
     }
 
 }
+
